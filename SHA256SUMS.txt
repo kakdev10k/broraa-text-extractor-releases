@@ -1,1 +1,1 @@
-295e34c14e390f13f04a099142c9c8be8f96cd85c93ecfe9f5ede88729fa369d  Broraa-Text-Extractor-1.0.0.zip
+de7668c3e05dc277b573a38eef2015640f90760a5ae004d0b789e5686cd4b1c5  Broraa-Text-Extractor-1.1.2.zip
